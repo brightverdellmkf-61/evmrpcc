@@ -424,6 +424,18 @@ dependencies = [
 ]
 
 [[package]]
+name = "e2e_rust"
+version = "0.1.0"
+dependencies = [
+ "candid 0.9.7",
+ "ic-cdk",
+ "ic-cdk-bindgen",
+ "ic-cdk-macros",
+ "ic-certified-map",
+ "ic-eth",
+]
+
+[[package]]
 name = "ecdsa"
 version = "0.16.8"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -729,6 +741,15 @@ dependencies = [
  "ic0",
  "serde",
  "serde_bytes",
+]
+
+[[package]]
+name = "ic-cdk-bindgen"
+version = "0.1.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "1b03d4379a83382bcad69913523bc151876245ff559d17bee5d478d459e72efd"
+dependencies = [
+ "candid 0.9.7",
 ]
 
 [[package]]
