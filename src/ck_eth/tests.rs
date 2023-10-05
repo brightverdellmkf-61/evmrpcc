@@ -1,4 +1,4 @@
-use super::*;
+use crate::ck_eth::*;
 
 fn check_response_normalization<O: HttpResponsePayload>(left: &str, right: &str) {
     fn add_envelope(reply: &str) -> Vec<u8> {

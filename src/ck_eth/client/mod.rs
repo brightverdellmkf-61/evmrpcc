@@ -1,16 +1,15 @@
-use crate::eth_rpc;
-use crate::eth_rpc::{
+use crate::ck_eth::eth_rpc::{
     are_errors_consistent, Block, BlockSpec, FeeHistory, FeeHistoryParams, GetLogsParam, Hash,
     HttpOutcallError, HttpOutcallResult, HttpResponsePayload, JsonRpcResult, LogEntry,
     ResponseSizeEstimate, SendRawTransactionResult, Transaction,
 };
+use crate::ck_eth::numeric::TransactionCount;
+use crate::ck_eth::{eth_rpc, EthereumNetwork};
+use crate::{DEBUG, INFO};
+use ic_canister_log::log;
 use providers::{RpcNodeProvider, MAINNET_PROVIDERS, SEPOLIA_PROVIDERS};
 use requests::GetTransactionCountParams;
 use responses::TransactionReceipt;
-use crate::{DEBUG, INFO};
-use crate::ck_eth::numeric::TransactionCount;
-use crate::ck_eth::state::State;
-use ic_canister_log::log;
 use serde::de::DeserializeOwned;
 use serde::Serialize;
 use std::collections::BTreeMap;
@@ -25,16 +24,12 @@ mod tests;
 
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct EthRpcClient {
-    chain_id: u64,
+    chain: EthereumNetwork,
 }
 
 impl EthRpcClient {
-    const fn new(chain_id: u64) -> Self {
-        Self { chain_id }
-    }
-
-    pub const fn from_state(state: &State) -> Self {
-        Self::new(state.ethereum_network())
+    const fn new(chain: EthereumNetwork) -> Self {
+        Self { chain }
     }
 
     fn providers(&self) -> &[RpcNodeProvider] {
