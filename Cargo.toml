@@ -91,7 +91,7 @@ ic-http-types = "0.1.0"
 ic-error-types = "0.2"
 ic-ethereum-types = "1.0.0"
 ic-management-canister-types = "0.3"
-ic-metrics-assert = { version = "0.1.1", features = ["pocket_ic"] }
+ic-metrics-assert = { version = "0.2.0", features = ["pocket_ic"] }
 ic-metrics-encoder = "1.1"
 ic-stable-structures = "0.6.8"
 maplit = "1.0.2"

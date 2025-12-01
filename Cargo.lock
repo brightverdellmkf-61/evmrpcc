@@ -1644,7 +1644,7 @@ dependencies = [
  "ic-test-utilities-load-wasm",
  "maplit",
  "minicbor 1.1.0",
- "pocket-ic",
+ "pocket-ic 9.0.2",
  "proptest",
  "rand 0.8.5",
  "regex",
@@ -2290,15 +2290,15 @@ dependencies = [
 
 [[package]]
 name = "ic-metrics-assert"
-version = "0.1.1"
+version = "0.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "38a58acbcd7c46554a52b8340e4f326d57ebf5c2d9dc7722f30ccf3e67dcb1c9"
+checksum = "7d74f5e67d382d612d7b4f2d232ea0cf6a8e777c8e0099cd45e01cf68efae0aa"
 dependencies = [
  "async-trait",
  "candid",
  "ic-http-types",
  "ic-management-canister-types",
- "pocket-ic",
+ "pocket-ic 10.0.0",
  "regex",
  "serde",
  "serde_bytes",
@@ -3202,6 +3202,39 @@ name = "pocket-ic"
 version = "9.0.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "4e523c23bda9dc26ae989aab647b8bd805b54c72a3f2f00d668830d8b490c9c8"
+dependencies = [
+ "backoff",
+ "base64 0.13.1",
+ "candid",
+ "flate2",
+ "hex",
+ "ic-certification",
+ "ic-management-canister-types",
+ "ic-transport-types",
+ "reqwest",
+ "schemars 0.8.22",
+ "serde",
+ "serde_bytes",
+ "serde_cbor",
+ "serde_json",
+ "sha2",
+ "slog",
+ "strum 0.26.3",
+ "strum_macros 0.26.4",
+ "tempfile",
+ "thiserror 2.0.17",
+ "tokio",
+ "tracing",
+ "tracing-appender",
+ "tracing-subscriber",
+ "wslpath",
+]
+
+[[package]]
+name = "pocket-ic"
+version = "10.0.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "4c9b78f339182efb981ceca2ac360aa280609f8d8c785e5a7eeda488f53497a8"
 dependencies = [
  "backoff",
  "base64 0.13.1",
