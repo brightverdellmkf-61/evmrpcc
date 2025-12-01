@@ -76,7 +76,7 @@ async-trait = "0.1.88"
 candid = { version = "0.10.13" }
 canhttp = { version = "0.3.0", features = ["json", "multi"] }
 canlog = { version = "0.2.0", features = ["derive"] }
-candid_parser = { version = "0.1.4" }
+candid_parser = { version = "0.2.3" }
 derive_more = { version = "2.0.1", features = ["from", "into"] }
 ethers-core = "2.0"
 ethnum = { version = "1.5.0", features = ["serde"] }
