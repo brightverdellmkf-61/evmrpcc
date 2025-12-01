@@ -95,7 +95,7 @@ ic-metrics-assert = { version = "0.1.1", features = ["pocket_ic"] }
 ic-metrics-encoder = "1.1"
 ic-stable-structures = "0.6.8"
 maplit = "1.0.2"
-minicbor = { version = "1.0.0", features = ["alloc", "derive"] }
+minicbor = { version = "2.1.3", features = ["alloc", "derive"] }
 num-bigint = "0.4.6"
 pocket-ic = "9.0.0"
 proptest = "1.6.0"
