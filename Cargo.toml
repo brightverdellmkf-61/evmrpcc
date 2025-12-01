@@ -109,7 +109,7 @@ strum = { version = "0.27.1", features = ["derive"] }
 thousands = "0.2"
 tokio = "1.44.1"
 tower = "0.5.2"
-tower-http = "0.6.2"
+tower-http = "0.6.7"
 thiserror = "2.0.12"
 url = "2.5"
 zeroize = { version = "1.8", features = ["zeroize_derive"] }
